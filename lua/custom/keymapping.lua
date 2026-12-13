@@ -1,6 +1,6 @@
 -- define common options
 local opts = {
-	noremap = true, -- non-recursive silent = true,  -- do not show message
+    noremap = true, -- non-recursive silent = true,  -- do not show message
 }
 
 -----------------
@@ -10,7 +10,7 @@ local opts = {
 -- Hint: see `:h vim.map.set()`
 -- Normal-mode <C-hjkl> is owned by vim-tmux-navigator.lua
 
-vim.keymap.set("n", "Q", "<CMD>:qall<CR>", opts)
+-- vim.keymap.set("n", "Q", "<CMD>:qall<CR>", opts)
 
 -- Resize with arrows
 -- delta: 2 lines
