@@ -1,7 +1,8 @@
 vim.pack.add({
-    { src = "https://github.com/williamboman/mason.nvim" },
-    { src = "https://github.com/williamboman/mason-lspconfig.nvim" },
+    -- { src = "https://github.com/williamboman/mason.nvim" },
+    -- { src = "https://github.com/williamboman/mason-lspconfig.nvim" },
     { src = "https://github.com/folke/lazydev.nvim" },
+    { src = "https://github.com/neovim/nvim-lspconfig" },
 })
 
 require("lazydev").setup({
@@ -46,28 +47,26 @@ local function set_diagnostic_hl()
 end
 set_diagnostic_hl()
 
-require("mason").setup({
-    ui = {
-        border = "rounded",
-    },
-})
+-- require("mason").setup({
+--     ui = {
+--         border = "rounded",
+--     },
+-- })
 
 vim.lsp.enable('lua_ls')
-vim.lsp.enable('pyright')
 vim.lsp.enable('clangd')
-vim.lsp.enable('ts_ls')
-vim.lsp.enable('bashls')
+vim.lsp.enable('basedpyright')
 vim.lsp.enable('tinymist')
-vim.lsp.enable('nil_ls')
+vim.lsp.enable('nixd')
 
-require("mason-lspconfig").setup({
-    ensure_installed = {
-        "lua_ls",
-        "pyright",
-        "clangd",
-        "ts_ls",
-        "bashls",
-        "tinymist",
-        "nil_ls"
-    }
-})
+-- require("mason-lspconfig").setup({
+--     ensure_installed = {
+--         "lua_ls",
+--         "pyright",
+--         "clangd",
+--         "ts_ls",
+--         "bashls",
+--         "tinymist",
+--         "nil_ls"
+--     }
+-- })
